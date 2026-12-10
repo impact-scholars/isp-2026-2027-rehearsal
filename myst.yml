@@ -9,11 +9,11 @@ project:
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-rehearsal
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+  authors:
+    - name:
+        given: Paolo
+        family: Marzolo
+      orcid: 0009-0003-1901-0866
   #     affiliations:
   #       - Your Institution
   #     email: you@example.org
@@ -21,8 +21,8 @@ project:
   #     roles:
   #       - conceptualization
   #       - writing - original draft
-  # keywords:
-  #   - keyword one
+  keywords:
+    - tutorial!
   #   - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
